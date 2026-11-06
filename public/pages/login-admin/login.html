@@ -1,0 +1,36 @@
+<main class="min-h-screen">
+    <div class="min-h-screen flex items-center justify-center bg-gradient-to-l from-rose-900 from-40% to-rose-950 p-4">
+        <article class="overflow-hidden w-full max-w-md bg-white rounded-lg shadow-2xl border border-gray-200/50">
+            <header class="p-4 text-center space-y-2">
+                <h1 class="text-2xl font-bold text-rose-900">📦 Controle de Estoque</h1>
+                <p class="text-base text-gray-600">Somente pessoas autorizadas podem entrar</p>
+            </header>
+
+            <section class="p-6 pt-2">
+                <form id="loginForm" class="space-y-5">
+                    <div class="space-y-2">
+                        <label for="email" class="block text-sm font-medium text-gray-900">Email</label>
+                        <input id="email" type="email" placeholder="seu@email.com" autocomplete="email"
+                            class="w-full h-11 px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-500" />
+                    </div>
+
+                    <div class="space-y-2">
+                        <label for="password" class="block text-sm font-medium text-gray-900">Senha</label>
+                        <div class="relative">
+                            <input id="password" type="password" placeholder="••••••••" autocomplete="current-password"
+                                class="w-full h-11 px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-500" />
+                            <button type="button" class="show-password absolute right-3 top-1/2 -translate-y-1/2 bg-white cursor-pointer">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <button id="btn-login" type="submit"
+                        class="w-full h-11 bg-gradient-to-r from-rose-900 from-50% to-rose-950 text-white font-medium rounded-lg hover:opacity-90 shadow-lg cursor-pointer">
+                        Entrar
+                    </button>
+                </form>
+            </section>
+        </article>
+    </div>
+</main>

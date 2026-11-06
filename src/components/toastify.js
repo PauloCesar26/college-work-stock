@@ -1,0 +1,18 @@
+import Toastify from "toastify-js";
+import "toastify-js/src/toastify.css";
+
+export function showToastify(text){
+    Toastify({
+        text: `${text}`,
+        duration: 2500,
+        gravity: "bottom",
+        position: "right",
+        stopOnFocus: true,
+        style: {
+            background: "rgb(0, 0, 0)",
+            color: "white",
+            borderRadius: "10px",
+            fontWeight: "bold"
+        },
+    }).showToast();
+}

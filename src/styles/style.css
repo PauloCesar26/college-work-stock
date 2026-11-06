@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+*{
+    font-family: "Inter", sans-serif;
+}
+svg{
+    pointer-events: none;
+}
+body{
+    min-width: 200px;
+    max-width: 2000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+nav .nav, .nav-mobile, footer div{
+    background-color: #82003e;
+}
+footer div{
+    color: #ffc67b;
+}
+.button{
+    background-color: #db9335;
+    color: black;
+}
+.button.active{
+    background-color: #f1b15c;
+}
+.done{
+    opacity: 0.6;
+    text-decoration: line-through;
+    font-style: italic;
+}

@@ -1,0 +1,47 @@
+<div id="navbar"></div>
+
+<main class="flex-1 w-full bg-red-950/90 text-white">
+    <div class="max-w-[650px] mx-auto p-5 space-y-5">
+        <h1 class="border-b-1 border-white pb-2 text-center font-bold text-[1.2rem]">Pedidos do dia <span id="current-date"></span></h1>
+
+        <form id="form" class="space-y-3">
+            <span class="flex flex-col gap-1">
+                <label for="name">Nome do cliente:</label>
+                <input type="text" id="name" placeholder="Digite o nome do cliente" class="bg-zinc-100 rounded-[6px] p-1 pl-2 text-black">
+            </span>
+
+            <span class="flex flex-col gap-1">
+                <label for="produto">Produto:</label>
+                <select id="produto" class="bg-zinc-100 text-black p-1 rounded-[10px]"></select>
+            </span>
+
+            <span class="flex flex-col gap-1">
+                <label for="quantidade">Quantidade:</label>
+                <input type="number" id="quantidade" min="1" value="1" class="bg-zinc-100 rounded-[6px] p-1 pl-2 text-black">
+            </span>
+
+            <div class="flex flex-col space-y-2 pt-3 border-t-2 border-zinc-100">
+                <button type="submit" class="font-bold pt-3 pb-3 bg-zinc-950 hover:bg-zinc-800 text-white rounded-[10px] cursor-pointer">
+                    Enviar
+                </button>
+                <button id="limpar" type="button" class="font-bold pt-3 pb-3 bg-zinc-950 hover:bg-zinc-800 text-white rounded-[10px] cursor-pointer">
+                    Excluir pedidos
+                </button>
+            </div>
+        </form>
+
+        <div class="border-t-1 border-zinc-100 pt-3 space-y-3">
+            <div class="sm:flex gap-4 items-center justify-center border-b-1 border-[#f4c170]/80 pb-1">
+                <p class="font-bold">Total pedido feito: <span id="qtd-pedido-panel">0</span></p>
+                <span class="max-sm:hidden">|</span>
+                <p class="font-bold">Pedido em preparo: <span id="qtd-pedido-preparing">0</span></p>
+            </div>
+            <h2 class="font-bold">🧾 Pedidos:</h2>
+            <div id="exibir-order"></div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="p-2 text-center font-bold opacity-90">&copy; Controle de Estoque</div>
+</footer>
