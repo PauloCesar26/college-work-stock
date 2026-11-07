@@ -27,8 +27,11 @@ Igual ao sistema antigo: o produto guarda a **quantidade cadastrada** e a
    ```bash
    mysql -u root -p < database.sql
    ```
-2. Conferir usuário/senha do MySQL em `server/db.js` (padrão `root` / `root`),
-   ou passar por variável de ambiente (`DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT`, `DB_NAME`).
+2. Criar o arquivo `.env` na **raiz do projeto** (mesma pasta do `package.json`) a partir do exemplo e ajustar com os dados do seu MySQL:
+   ```bash
+   cp .env.example .env
+   ```
+   O `.env` é lido só pelo servidor (`server/db.js`), nunca pelo front-end. Sem `.env`, são usados os padrões (`localhost`, `root`, senha vazia, `controle_estoque`).
 3. Instalar e rodar (sobe a API na porta 3000 e o Vite na 5173):
    ```bash
    npm install

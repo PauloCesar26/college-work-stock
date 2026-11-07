@@ -1,9 +1,10 @@
+// Carrega o .env (da raiz do projeto) ANTES de criar a conexão
+import "dotenv/config";
 import mysql from "mysql2/promise";
 
-// Altere aqui os dados do seu MySQL local
 export const db = mysql.createPool({
     host: process.env.DB_HOST || "localhost",
-    port: process.env.DB_PORT || 3306,
+    port: Number(process.env.DB_PORT) || 3306,
     user: process.env.DB_USER || "root",
     password: process.env.DB_PASSWORD || "",
     database: process.env.DB_NAME || "controle_estoque",
