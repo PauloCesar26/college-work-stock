@@ -3,6 +3,7 @@ import cors from "cors";
 import { authRoutes } from "./routes/auth.js";
 import { productsRoutes } from "./routes/products.js";
 import { ordersRoutes } from "./routes/orders.js";
+import 'dotenv/config';
 
 const app = express();
 app.use(cors());

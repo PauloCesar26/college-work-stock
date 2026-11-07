@@ -4,6 +4,7 @@ import { estoque } from "./pages/estoquePage/scriptStock.js";
 import { pedido } from "./pages/pedidoPage/scriptOrders.js";
 import { home } from "./pages/homePage/scriptHome.js";
 import { makeNavbarWorks } from "./components/navbar.js";
+import 'dotenv/config';
 
 const app = document.getElementById("app");
 const routes = {
