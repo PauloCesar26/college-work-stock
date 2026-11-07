@@ -1,4 +1,3 @@
-// Carrega o .env (da raiz do projeto) ANTES de criar a conexão
 import "dotenv/config";
 import mysql from "mysql2/promise";
 

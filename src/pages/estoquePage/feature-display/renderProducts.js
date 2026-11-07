@@ -23,8 +23,12 @@ export async function renderProducts(onEdit){
                 <p class="border-b-1 text-center">${product.quantidade}</p>
                 <p class="border-b-1 text-center ${product.quantidadeAtual <= 0 ? "text-red-400 font-bold" : ""}">${product.quantidadeAtual}</p>
                 <div class="flex gap-2">
-                    <button data-edit="${product.id}" class="bg-[#f4a236] text-black pt-1 pb-1 pl-3 pr-3 rounded-[10px] cursor-pointer">Editar</button>
-                    <button data-delete="${product.id}" class="bg-[#ff5b5b] text-black pt-1 pb-1 pl-3 pr-3 rounded-[10px] cursor-pointer">Excluir</button>
+                    <button data-edit="${product.id}" class="bg-[#f4a236] text-black pt-1 pb-1 pl-3 pr-3 rounded-[10px] cursor-pointer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pencil preview-icon"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></svg>
+                    </button>
+                    <button data-delete="${product.id}" class="bg-[#ff5b5b] text-black pt-1 pb-1 pl-3 pr-3 rounded-[10px] cursor-pointer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash preview-icon"><path d="M10 11v6"/><path d="M14 11v6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                    </button>
                 </div>
             `);
         });

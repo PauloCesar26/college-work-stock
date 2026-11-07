@@ -11,8 +11,6 @@ export function estoque(){
     const btnSalvar = document.getElementById("btn-salvar");
     const btnCancelar = document.getElementById("btn-cancelar");
 
-    document.getElementById("current-date").textContent = formattedDate();
-
     const resetForm = () => {
         form.reset();
         productId.value = "";

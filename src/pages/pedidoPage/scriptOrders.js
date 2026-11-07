@@ -12,8 +12,6 @@ export function pedido(){
     const produto = document.getElementById("produto");
     const quantidade = document.getElementById("quantidade");
 
-    document.getElementById("current-date").textContent = formattedDate();
-
     // Recarrega a lista de pedidos e o estoque disponível no select
     const refresh = async () => {
         loadingOverlay.show();
