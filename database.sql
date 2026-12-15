@@ -25,4 +25,7 @@ CREATE TABLE IF NOT EXISTS orders (
 );
 
 -- Usuário padrão para login
-INSERT IGNORE INTO users (email, password) VALUES ('admin', '123456');
+INSERT IGNORE INTO users (email, password) VALUES ('admin@admin.com', '123456');
+
+SELECT * FROM users;
+SELECT * FROM products;
